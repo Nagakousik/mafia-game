@@ -15,3 +15,13 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Mafia Night design system
+
+- Use pnpm exclusively for package management and frontend scripts; do not use npm, npx, or yarn.
+- Read `design-system/README.md` before doing UI work.
+- Use the existing tokens and relevant `design-system/guidelines/` documents for all UI styling.
+- Do not add inconsistent hardcoded colors, font choices, spacing, radii, shadows, or motion values when a design token applies.
+- Build responsive, accessible UI with semantic HTML, keyboard support, visible focus, adequate contrast, and reduced-motion behavior.
+- When introducing a reusable UI pattern, update the relevant design-system guideline and add or adjust centralized tokens only when needed.
+- Preserve the existing Next.js agent instructions above.
