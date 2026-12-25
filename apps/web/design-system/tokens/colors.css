@@ -1,0 +1,27 @@
+:root {
+  color-scheme: light;
+
+  --palette-ivory-50: #fbfaf6;
+  --palette-ivory-100: #f2efe5;
+  --palette-ivory-200: #e7e2d4;
+  --palette-porcelain: #fffdf8;
+  --palette-ink: #263832;
+  --palette-muted: #66736d;
+  --palette-jade-300: #9cc6b2;
+  --palette-jade-500: #568d76;
+  --palette-jade-700: #35634f;
+  --palette-aqua-300: #a7d9d6;
+  --palette-aqua-500: #61aaa7;
+  --palette-opal-pink: #e9c7d0;
+  --palette-opal-blue: #b7d3dc;
+  --palette-opal-gold: #e7d6a7;
+  --palette-indigo-950: #171b37;
+  --palette-indigo-900: #20264a;
+  --palette-indigo-800: #303963;
+  --palette-periwinkle-300: #aab4e4;
+  --palette-periwinkle-500: #7e8bc9;
+  --palette-moonlight: #e4e7fa;
+  --palette-danger: #a84f55;
+  --palette-warning: #9b7134;
+  --palette-success: #3d765d;
+}

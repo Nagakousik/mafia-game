@@ -1,0 +1,64 @@
+:root,
+[data-theme="day"] {
+  color-scheme: light;
+  --theme-canvas: var(--palette-ivory-50);
+  --theme-surface: var(--palette-porcelain);
+  --theme-surface-raised: var(--palette-ivory-100);
+  --theme-text: var(--palette-ink);
+  --theme-text-muted: var(--palette-muted);
+  --theme-border: var(--palette-ivory-200);
+  --theme-primary: var(--palette-jade-700);
+  --theme-primary-hover: var(--palette-jade-500);
+  --theme-primary-active: var(--palette-jade-700);
+  --theme-accent: var(--palette-aqua-500);
+  --theme-opal: var(--palette-opal-blue);
+  --theme-focus: var(--palette-jade-500);
+  --theme-disabled: var(--palette-ivory-200);
+  --theme-error: var(--palette-danger);
+  --theme-warning: var(--palette-warning);
+  --theme-success: var(--palette-success);
+  --theme-overlay: rgb(28 39 35 / 45%);
+  --theme-loading: var(--palette-jade-300);
+  --ambient-glow: rgb(231 214 167 / 22%);
+}
+
+[data-theme="night"] {
+  color-scheme: dark;
+  --theme-canvas: var(--palette-indigo-950);
+  --theme-surface: var(--palette-indigo-900);
+  --theme-surface-raised: var(--palette-indigo-800);
+  --theme-text: var(--palette-moonlight);
+  --theme-text-muted: #b9c0dc;
+  --theme-border: rgb(170 180 228 / 24%);
+  --theme-primary: var(--palette-periwinkle-300);
+  --theme-primary-hover: var(--palette-periwinkle-500);
+  --theme-primary-active: var(--palette-periwinkle-300);
+  --theme-accent: var(--palette-aqua-300);
+  --theme-opal: var(--palette-periwinkle-500);
+  --theme-focus: var(--palette-aqua-300);
+  --theme-disabled: #464d70;
+  --theme-error: #ed9a9e;
+  --theme-warning: #e6c17e;
+  --theme-success: #9cc6b2;
+  --theme-overlay: rgb(10 13 28 / 68%);
+  --theme-loading: var(--palette-periwinkle-500);
+  --ambient-glow: rgb(126 139 201 / 16%);
+}
+
+@theme inline {
+  --color-canvas: var(--theme-canvas);
+  --color-surface: var(--theme-surface);
+  --color-surface-raised: var(--theme-surface-raised);
+  --color-text: var(--theme-text);
+  --color-text-muted: var(--theme-text-muted);
+  --color-border: var(--theme-border);
+  --color-primary: var(--theme-primary);
+  --color-primary-hover: var(--theme-primary-hover);
+  --color-accent: var(--theme-accent);
+  --color-opal: var(--theme-opal);
+  --color-focus: var(--theme-focus);
+  --color-disabled: var(--theme-disabled);
+  --color-error: var(--theme-error);
+  --color-warning: var(--theme-warning);
+  --color-success: var(--theme-success);
+}

@@ -1,0 +1,13 @@
+:root {
+  --elevation-soft: 0 0.5rem 1.75rem rgb(38 56 50 / 8%);
+  --elevation-raised: 0 1rem 2.5rem rgb(38 56 50 / 13%), 0 0.15rem 0.45rem rgb(38 56 50 / 7%);
+  --elevation-inset: inset 0 1px 2px rgb(38 56 50 / 8%);
+  --elevation-focus: 0 0 0 3px rgb(86 141 118 / 34%);
+  --elevation-opal: 0 0.5rem 1.75rem rgb(126 139 201 / 20%);
+}
+
+@theme inline {
+  --shadow-soft: var(--elevation-soft);
+  --shadow-raised: var(--elevation-raised);
+  --shadow-focus: var(--elevation-focus);
+}
