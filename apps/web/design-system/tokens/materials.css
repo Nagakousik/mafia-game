@@ -6,3 +6,8 @@
   --material-crystal-night: linear-gradient(135deg, rgb(170 180 228 / 25%), rgb(126 139 201 / 17%) 55%, rgb(167 217 214 / 20%));
   --material-blur: 18px;
 }
+
+[data-theme="night"] {
+  --material-frosted: rgb(32 38 74 / 72%);
+  --material-frosted-border: rgb(170 180 228 / 24%);
+}

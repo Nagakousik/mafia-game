@@ -6,7 +6,7 @@ Primary actions use an opal or jade surface with clear text contrast, a defined 
 
 ## Inputs
 
-Inputs use a solid surface, semantic border, persistent label, and concise help or error text. Focus uses `--theme-focus` and a non-color cue. Keep validation adjacent to the field and connect it with `aria-describedby`.
+Inputs use a solid surface and `--theme-control-border` for field boundaries; reserve `--theme-border` for decorative borders. Provide a persistent label and concise help or error text. Focus uses `--theme-focus` and a non-color cue. Keep validation adjacent to the field and connect it with `aria-describedby`.
 
 ## Cards and modals
 

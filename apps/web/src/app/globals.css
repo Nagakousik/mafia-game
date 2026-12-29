@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "../../design-system/tokens/index.css";
+@custom-variant dark (&:where([data-theme="night"], [data-theme="night"] *));
 
 * {
   box-sizing: border-box;
@@ -30,7 +31,7 @@ body {
 }
 
 ::selection {
-  color: var(--theme-text);
+  color: var(--theme-on-opal);
   background: var(--theme-opal);
 }
 

@@ -6,6 +6,10 @@
   --elevation-opal: 0 0.5rem 1.75rem rgb(126 139 201 / 20%);
 }
 
+[data-theme="night"] {
+  --elevation-focus: 0 0 0 3px rgb(167 217 214 / 34%);
+}
+
 @theme inline {
   --shadow-soft: var(--elevation-soft);
   --shadow-raised: var(--elevation-raised);

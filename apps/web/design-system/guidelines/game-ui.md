@@ -6,7 +6,7 @@ Show room status, player count, readiness, and host actions as clearly labelled 
 
 ## Role reveal and night actions
 
-Role reveals use a restrained role-specific aura from `tokens/roles.css`, a 550ms hold, and a clearly readable role name and instruction. Do not reveal private role information in shared announcements, document titles, or accessible text visible to other players. Night actions state the target, consequence, and confirmation status before submission.
+Role reveals use a restrained role-specific aura from `tokens/roles.css`, a 550ms hold, and a clearly readable role name and instruction. Render role names with `--theme-text`; role colors and auras are accents, not the only label or meaning. Do not reveal private role information in shared announcements, document titles, or accessible text visible to other players. Night actions state the target, consequence, and confirmation status before submission.
 
 ## Voting and phases
 

@@ -6,10 +6,11 @@
   --palette-ivory-200: #e7e2d4;
   --palette-porcelain: #fffdf8;
   --palette-ink: #263832;
-  --palette-muted: #66736d;
+  --palette-muted: #5f6b65;
   --palette-jade-300: #9cc6b2;
   --palette-jade-500: #568d76;
   --palette-jade-700: #35634f;
+  --palette-jade-800: #294d3d;
   --palette-aqua-300: #a7d9d6;
   --palette-aqua-500: #61aaa7;
   --palette-opal-pink: #e9c7d0;
@@ -22,6 +23,6 @@
   --palette-periwinkle-500: #7e8bc9;
   --palette-moonlight: #e4e7fa;
   --palette-danger: #a84f55;
-  --palette-warning: #9b7134;
+  --palette-warning: #7a571d;
   --palette-success: #3d765d;
 }
