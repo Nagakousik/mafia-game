@@ -1,0 +1,25 @@
+:root {
+  --role-mafia: #9a626c;
+  --role-mafia-aura: rgb(154 98 108 / 18%);
+  --role-detective: #628aa5;
+  --role-detective-aura: rgb(98 138 165 / 18%);
+  --role-doctor: #6f9a7f;
+  --role-doctor-aura: rgb(111 154 127 / 18%);
+  --role-villager: #b39459;
+  --role-villager-aura: rgb(179 148 89 / 16%);
+  --role-neutral: #8978ad;
+  --role-neutral-aura: rgb(137 120 173 / 18%);
+}
+
+[data-theme="night"] {
+  --role-mafia: #dc9aa8;
+  --role-mafia-aura: rgb(220 154 168 / 20%);
+  --role-detective: #9fc3e0;
+  --role-detective-aura: rgb(159 195 224 / 20%);
+  --role-doctor: #a9d1b6;
+  --role-doctor-aura: rgb(169 209 182 / 20%);
+  --role-villager: #e2c993;
+  --role-villager-aura: rgb(226 201 147 / 18%);
+  --role-neutral: #c5b4e6;
+  --role-neutral-aura: rgb(197 180 230 / 20%);
+}

@@ -1,0 +1,15 @@
+:root {
+  --shape-radius-sm: 0.5rem;
+  --shape-radius-md: 0.875rem;
+  --shape-radius-lg: 1.25rem;
+  --shape-radius-xl: 1.75rem;
+  --shape-radius-pill: 999px;
+  --border-width: 1px;
+}
+
+@theme inline {
+  --radius-sm: var(--shape-radius-sm);
+  --radius-md: var(--shape-radius-md);
+  --radius-lg: var(--shape-radius-lg);
+  --radius-xl: var(--shape-radius-xl);
+}
